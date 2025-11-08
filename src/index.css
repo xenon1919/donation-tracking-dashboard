@@ -1,0 +1,25 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fc;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+.hover-card {
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+footer {
+  letter-spacing: 0.5px;
+}
